@@ -9,6 +9,7 @@ Step 2:
 Then the generated CSV file is loaded into jupyter. Altair packages have been installed for creating the plots. Now the data is viewed as different plots and pickle file is generated. 
 https://github.com/nehareddy9399/5222-Feature-Engineering/blob/main/picscrn.PNG
 https://github.com/nehareddy9399/5222-Feature-Engineering/blob/main/picscrn1.PNG
+https://github.com/nehareddy9399/5222-Feature-Engineering/blob/main/picscrn2.PNG
 
 Step 3: Exploring data analysis
 In this we will do some data analysis over our dataset, deleted punctuations. The CSV file would be given as an input file and a pickle file is generated.
