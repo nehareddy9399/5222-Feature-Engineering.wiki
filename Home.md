@@ -3,7 +3,7 @@ And for that there are 5 steps to be followed and they are :-
 
 Step 1: 
 Here I took two articles on Autonomous Cars named those two text files as lamborgini, tesla.By using python code in R-Studio I have 
-converted all the textfilesp into one CSV file (Neha.csv).
+converted all the textfilesp into one CSV file.
 
 Step 2: 
 Then the generated CSV file is loaded into jupyter. Altair packages have been installed for creating the plots. Now the data is viewed as different plots and pickle file is generated. 
@@ -17,4 +17,4 @@ In this we will do some data analysis over our dataset, deleted punctuations. Th
 Using this pickle file datasets like X train,Y train and X test, Y test are generated. Both the Xtrain, Ytrain are used to predict the Xtest and Ytest.
 
 Step 4:
-Using these datasets, tried to predict the accuracy but facing errors here. Below is the screenshot
+Using these datasets, tried to predict the accuracy but facing errors here.
